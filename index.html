@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asthev — Elevated Webstore</title>
+    <meta name="description" content="Asthev is a premium webstore experience with a polished shopping journey, login, and dashboard." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              blush: {
+                50: '#fff7fb',
+                100: '#ffe8f3',
+                200: '#ffc9e3',
+                300: '#ff9fd0',
+                400: '#ff70ba',
+                500: '#f83f9d',
+                600: '#de1b84',
+              },
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html { scroll-behavior: smooth; }
+      body {
+        background:
+          radial-gradient(circle at top left, rgba(248, 63, 157, 0.09), transparent 28%),
+          radial-gradient(circle at top right, rgba(255, 159, 208, 0.14), transparent 32%),
+          linear-gradient(180deg, #ffffff 0%, #fff9fc 38%, #ffffff 100%);
+      }
+      ::selection { background: rgba(248, 63, 157, 0.22); }
+      .glass {
+        background: rgba(255,255,255,0.72);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border: 1px solid rgba(255,255,255,0.55);
+      }
+      .card-shadow { box-shadow: 0 16px 50px rgba(22, 11, 31, 0.08); }
+      .pink-grid {
+        background-image:
+          linear-gradient(rgba(248, 63, 157, 0.08) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(248, 63, 157, 0.08) 1px, transparent 1px);
+        background-size: 28px 28px;
+      }
+    </style>
+  </head>
+  <body class="text-slate-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
